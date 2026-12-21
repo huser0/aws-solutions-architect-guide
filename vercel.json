@@ -1,3 +1,9 @@
 {
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "redirects": [
+    {
+      "destination": "https://hugosergio.com.br/guides/#/aws-saa-c03",
+      "source": "/(.*)",
+      "permanent": true
+    }
+  ]
 }
